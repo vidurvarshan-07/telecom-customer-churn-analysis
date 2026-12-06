@@ -1,12 +1,10 @@
-import os
-
 import streamlit as st
 
 from dashboard.components import population, sidebar
 from dashboard.config import DATA_PATH
 from dashboard.data import load_data
 from dashboard.filters import apply_filters
-from dashboard.exports import customer_csv, local_download_allowed, summary_csv
+from dashboard.exports import summary_csv
 from dashboard.segmentation import charge_edges
 from dashboard.styles import CSS
 from dashboard.views import behaviour, executive, retention, segmentation, statistics
@@ -52,10 +50,7 @@ def main():
     population(selected, full, selection, baseline)
     page.run()
     with st.sidebar.expander("Download selection"):
-        st.caption("Customer records are restricted to local use. Redistribution rights are unverified.")
-        if local_download_allowed(os.getenv("CHURN_LOCAL_CUSTOMER_EXPORT"), st.get_option("server.address")):
-            st.download_button("Filtered customer CSV", customer_csv(selected),
-                               "filtered_customers.csv", "text/csv", disabled=selected.empty)
+        st.caption("Download the aggregate summary for the selected customers.")
         st.download_button("Aggregated summary CSV", summary_csv(selected, edges, calls),
                            "churn_summary.csv", "text/csv", disabled=selected.empty,
                            on_click="ignore")

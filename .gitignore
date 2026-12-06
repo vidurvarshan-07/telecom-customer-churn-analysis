@@ -10,10 +10,6 @@ venv/
 *.pem
 *.key
 .streamlit/secrets.toml
-/data/
-/notebooks/
-/reports/
-/assets/screenshots/*.png
 /downloads/
 filtered_customers*.csv
 churn_summary*.csv

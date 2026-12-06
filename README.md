@@ -1,8 +1,10 @@
 # Telecom Customer Churn Analytics & Customer Retention Intelligence
 
 ![Python 3.14 tested](https://img.shields.io/badge/Python-3.14%20tested-142840)
-![Streamlit dashboard](https://img.shields.io/badge/Streamlit-Interactive%20BI-087F78)
+[![Streamlit deployment](https://img.shields.io/badge/Streamlit-Live%20Demo-FF4B4B?logo=streamlit&logoColor=white)](https://telecom-churn-analytics-vidur.streamlit.app/)
 ![24 automated tests passed](https://img.shields.io/badge/pytest-24%20passed-087F78)
+
+**[Live Demo](https://telecom-churn-analytics-vidur.streamlit.app/)**
 
 An interactive business intelligence dashboard that turns 1,000 telecom customer records into a retention case study. It helps an analyst compare observed churn across customer groups, judge the strength and uncertainty of those comparisons, and identify interventions worth testing.
 
